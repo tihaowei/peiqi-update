@@ -1,8 +1,8 @@
 {
-  "version": "3.0.6",
-  "url": "https://github.com/tihaowei/peiqi-update/releases/download/v3.0.6/PEIQI-v3.0.6-lite-multi.zip",
-  "sha256": "7b40dc57752b50b282fa62065893b2fc360f0f5df221ac09db2e9d6808b703e1",
-  "notes": "第三十七轮（v3.0.6）：修复「选了六周目却进入英雄关」——切换周目时先按周目算出真实关卡，再同步英雄档位与关卡下拉并记录选关，不再沿用旧英雄关 map；选择六周目立即切到对应普通关并保留六周目。其余沿用 v3.0.5（在线更新/覆盖安装继承上一版本数据与登录态）、v3.0.4（本地素材缓存与线路归属修复）、v3.0.3 与 v3.0.2 修复。同版本另提供在线版（默认强制在线、不依赖 assets.zip）与测试版，见 Release 附件。",
-  "file": "PEIQI-v3.0.6-lite-multi.zip",
-  "size": 4365608
+  "version": "3.0.7",
+  "url": "https://github.com/tihaowei/peiqi-update/releases/download/v3.0.7/PEIQI-v3.0.7-lite-multi.zip",
+  "sha256": "e930cffaa242085e2ff883117ec1a5536202efaa0fa69b25edb19b5b39a386c4",
+  "notes": "第三十八轮（v3.0.7）：修复普通关被误升为英雄关——选择第4/5章普通关（如六周目）时，进图阶段 heroForMap 不再按 baseId 把目标兜底成英雄关；仅当目标自带英雄档位或名称明确含“英雄”时才按英雄关处理。修复重场景掉帧后实际倍速下降——倍速步进按墙钟时间×设定倍速补齐被引擎帧间隔上限截掉的时间，仍保留每帧 5×倍速上限。其余沿用 v3.0.6（周目下拉联动、在线版默认强制在线+静态缓存256MB、缓存键不含Cookie）、v3.0.5（在线更新/覆盖安装继承数据与登录态）、v3.0.4、v3.0.3、v3.0.2 修复。同版本另提供在线版与测试版，见 Release 附件。",
+  "file": "PEIQI-v3.0.7-lite-multi.zip",
+  "size": 4366645
 }
