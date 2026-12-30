@@ -1,8 +1,8 @@
 {
-  "version": "3.0.5",
-  "url": "https://github.com/tihaowei/peiqi-update/releases/download/v3.0.5/PEIQI-v3.0.5-full-single.zip",
-  "sha256": "fc55494a188bde4e504cc73b4c343e3b78eb34008eb0ffd0132572cfda59a80d",
-  "notes": "第三十六轮（v3.0.5）：在线更新/覆盖安装到新版本时首次启动自动继承上一版本的数据（peiq-settings.json、WebView2 登录态/cookie 与内嵌 localStorage、内挂全部设置），更新后不用重新登录、不用重填内挂设置，旧版本目录保留；修复「选了六周目却进入英雄关」：周目下拉切回普通周目时英雄关自动换成对应普通关并保留所选周目，切英雄档位时自动换成对应英雄关，内挂未开启时改选关设置也立即记作下次出发目标，不再把隐藏 HUD 上一局的残留文字当作关卡依据。沿用 v3.0.4 本地素材缓存与线路归属修复、v3.0.3 英雄关标识与关卡类型持久化/自动拒绝公会战与竞技场弹窗、v3.0.2 自动更新修复。内置助手 2.1.3 / 内挂 1.7.48。",
-  "file": "PEIQI-v3.0.5-full-single.zip",
-  "size": 4363291
+  "version": "3.0.6",
+  "url": "https://github.com/tihaowei/peiqi-update/releases/download/v3.0.6/PEIQI-v3.0.6-full-single.zip",
+  "sha256": "5871af1088a5807c927887e08f6b71d2b3774333d7b5898dd95239d770f80c46",
+  "notes": "第三十七轮（v3.0.6）：修复「选了六周目却进入英雄关」——切换周目时先按周目算出真实关卡，再同步英雄档位与关卡下拉并记录选关，不再沿用旧英雄关 map；选择六周目立即切到对应普通关并保留六周目。其余沿用 v3.0.5（在线更新/覆盖安装继承上一版本数据与登录态）、v3.0.4（本地素材缓存与线路归属修复）、v3.0.3 与 v3.0.2 修复。同版本另提供在线版（默认强制在线、不依赖 assets.zip）与测试版，见 Release 附件。",
+  "file": "PEIQI-v3.0.6-full-single.zip",
+  "size": 4365632
 }
