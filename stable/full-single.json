@@ -1,8 +1,8 @@
 {
-  "version": "3.0.1",
-  "url": "https://github.com/tihaowei/peiqi-update/releases/download/v3.0.1/PEIQI-v3.0.1-full-single.zip",
-  "sha256": "d153fe1cd8ca31e6023659c22fd39c3b0e199122ae4ad177a5cd134ddcab3843",
-  "notes": "第二十四至三十二轮汇总：素材在线更新增加失败重试与补齐（3 次重试，主清单全量覆盖）；内挂自动副本新增「自动放逐 / 自动专注」清单与开团难度自动降级；副本守点区改为留圈清怪、移动前做可达性校验、2.2 秒原地卡位自动脱困并写 stuck 日志；新增设置分享码（性能/内挂/游戏设置一键复制与导入）；刷关周目并入英雄关卡与无际地区；多人副本自动寻路修复与好友服副本 10 倍速；内置助手 2.1.3 / 内挂 1.7.48。",
-  "file": "PEIQI-v3.0.1-full-single.zip",
-  "size": 4358257
+  "version": "3.0.2",
+  "url": "https://github.com/tihaowei/peiqi-update/releases/download/v3.0.2/PEIQI-v3.0.2-full-single.zip",
+  "sha256": "c6dd1a728c087522e89443092af4336612af6b29b970346f4c8dfb49ed6e653b",
+  "notes": "第三十三轮（v3.0.2）修复自动更新：点确定后程序不再被托盘隐藏逻辑拦下，会真正退出并由更新脚本替换文件后自动启动新版本（修复 exe 目录尾部反斜杠导致 -Staging 参数被吞、脚本静默失败的问题；脚本新增 update\\apply-update.log 日志、复制重试与失败弹窗）。第三十二轮：自动副本放逐/专注清单、开团难度自动降级、守点留圈/可达校验/2.2 秒卡位脱困；分享码覆盖性能+内挂+游戏设置；素材在线更新重试补齐。内置助手 2.1.3 / 内挂 1.7.48。",
+  "file": "PEIQI-v3.0.2-full-single.zip",
+  "size": 4359407
 }
