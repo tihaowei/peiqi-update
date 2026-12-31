@@ -1,8 +1,8 @@
 {
-  "version": "3.0.7",
-  "url": "https://github.com/tihaowei/peiqi-update/releases/download/v3.0.7/PEIQI-v3.0.7-full-single.zip",
-  "sha256": "7b67dddf9e641cf7130346cc295f4121c723d4e7dfb69bc6d81fe82b53b784d6",
-  "notes": "第三十八轮（v3.0.7）：修复普通关被误升为英雄关——选择第4/5章普通关（如六周目）时，进图阶段 heroForMap 不再按 baseId 把目标兜底成英雄关；仅当目标自带英雄档位或名称明确含“英雄”时才按英雄关处理。修复重场景掉帧后实际倍速下降——倍速步进按墙钟时间×设定倍速补齐被引擎帧间隔上限截掉的时间，仍保留每帧 5×倍速上限。其余沿用 v3.0.6（周目下拉联动、在线版默认强制在线+静态缓存256MB、缓存键不含Cookie）、v3.0.5（在线更新/覆盖安装继承数据与登录态）、v3.0.4、v3.0.3、v3.0.2 修复。同版本另提供在线版与测试版，见 Release 附件。",
-  "file": "PEIQI-v3.0.7-full-single.zip",
-  "size": 4366626
+  "version": "3.0.8",
+  "url": "https://github.com/tihaowei/peiqi-update/releases/download/v3.0.8/PEIQI-v3.0.8-full-single.zip",
+  "sha256": "fe5665ecdafefe273434c05e8967f8aaeaaea1bf365b94f77bdcb3e1e39468a0",
+  "notes": "第三十八轮至第四十三轮汇总（v3.0.8）：版本精简为完整版与在线版（各单开/多开）；在线更新保留本机 hook 修复/自用版助手并备份到 update\\assistant-backup，在线版改用 online 清单不再串成完整版；修复新版本仅存在 instance2 等非默认槽位时数据不继承；包含内挂 10× 长会话掉回 1× 修复（__RO_SPD.k 多钩子共存）、普通关误升英雄关修复、掉帧墙钟补偿；两端均内置最新公开版助手。",
+  "file": "PEIQI-v3.0.8-full-single.zip",
+  "size": 4358649
 }
