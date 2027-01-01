@@ -1,8 +1,8 @@
 {
-  "version": "3.0.8",
-  "url": "https://github.com/tihaowei/peiqi-update/releases/download/v3.0.8/PEIQI-v3.0.8-full-multi.zip",
-  "sha256": "d4457cef79e0e79a8f77215d2710439b42f742e56942fcbcc7a9df3c445ce781",
-  "notes": "第三十八轮至第四十三轮汇总（v3.0.8）：版本精简为完整版与在线版（各单开/多开）；在线更新保留本机 hook 修复/自用版助手并备份到 update\\assistant-backup，在线版改用 online 清单不再串成完整版；修复新版本仅存在 instance2 等非默认槽位时数据不继承；包含内挂 10× 长会话掉回 1× 修复（__RO_SPD.k 多钩子共存）、普通关误升英雄关修复、掉帧墙钟补偿；两端均内置最新公开版助手。",
-  "file": "PEIQI-v3.0.8-full-multi.zip",
-  "size": 4358743
+  "version": "3.0.9",
+  "url": "https://github.com/tihaowei/peiqi-update/releases/download/v3.0.9/PEIQI-v3.0.9-full-multi.zip",
+  "sha256": "f4f08cb170d8901ca7e46d54a639ad56a942b30452a54072c3a7617aabcde74e",
+  "notes": "PEIQI 性能客户端 v3.0.9（2027-01-01）：修复自动通关静默选牌失效与清单顺序；无际篇章支持官方我很强；修复第6章选关默认只显示当前地区（现列出全部13图）；自动副本多点守点、放逐/专注按钮识别、结算后自动回到角色再开下一把、面板刷新降载；适配新版邮件界面与末日副本；统一性能设置中文名与一键省心模式。",
+  "file": "PEIQI-v3.0.9-full-multi.zip",
+  "size": 4378230
 }
